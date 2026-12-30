@@ -90,14 +90,13 @@ export function Hero({ onNavigate }: HeroProps) {
             </p>
 
             <div className="mt-6 flex flex-col gap-3 md:flex-row md:flex-wrap md:items-center">
-              <button
-                type="button"
-                onClick={() => onNavigate('features')}
+              <a
+                href="/product"
                 className="inline-flex w-full md:w-auto items-center justify-center gap-2 rounded-full bg-[#F96501] px-6 py-3.5 text-[0.9375rem] font-medium text-white transition-colors duration-200 hover:bg-[#e05900] whitespace-nowrap shrink-0"
               >
                 <span>Explore Platform</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </button>
+              </a>
               <button
                 type="button"
                 onClick={() => onNavigate('demo')}

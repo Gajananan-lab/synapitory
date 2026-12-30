@@ -119,11 +119,7 @@ export function Header({ activeSection, onNavigate, onMenuToggle }: HeaderProps)
           {/* Desktop CTA + Mobile trigger */}
           <div className="flex items-center gap-3 shrink-0">
             <a
-              href="#contact"
-              onClick={(e) => {
-                e.preventDefault();
-                handleLinkClick('contact');
-              }}
+              href="/product"
               className="header-cta-uiverse hidden lg:inline-flex shrink-0"
             >
               <span className="header-cta-uiverse-txt">Synap Core</span>
@@ -188,11 +184,7 @@ export function Header({ activeSection, onNavigate, onMenuToggle }: HeaderProps)
           </ul>
           <div className="mt-6 pt-2">
             <a
-              href="#contact"
-              onClick={(e) => {
-                e.preventDefault();
-                handleLinkClick('contact');
-              }}
+              href="/product"
               className="header-cta-uiverse flex w-full !h-12"
             >
               <span className="header-cta-uiverse-txt">Synap Core</span>

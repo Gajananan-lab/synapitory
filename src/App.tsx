@@ -16,12 +16,17 @@ import { Preloader } from './components/Preloader';
 import { Pricing } from './components/Pricing';
 import { StoryProgressRail } from './components/StoryProgressRail';
 import { Testimonials } from './components/Testimonials';
+import { ProductPage } from './components/ProductPage';
 import { NAV_ITEMS } from './data/siteContent';
 
 gsap.registerPlugin(ScrollTrigger);
 ScrollTrigger.config({ ignoreMobileResize: true });
 
 export default function App() {
+  return window.location.pathname.replace(/\/$/, '') === '/product' ? <ProductPage /> : <HomePage />;
+}
+
+function HomePage() {
   const [activeSection, setActiveSection] = useState<string>('home');
   const [legalDoc, setLegalDoc] = useState<LegalDocType>(null);
   const [menuOpen, setMenuOpen] = useState<boolean>(false);
